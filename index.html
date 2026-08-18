@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Project Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Student Project Board</h1>
+  </header>
+
+  <div id="btns">
+    <button id="td" class="btn on">Todo</button>
+    <button id="pn" class="btn">Pending</button>
+    <button id="pg" class="btn">In Progress</button>
+    <button id="hd" class="btn">On Hold</button>
+    <button id="al" class="btn">Show All</button>
+  </div>
+
+  <form id="fm">
+
+    <input type="text" id="ttl" placeholder="Task title..." required>
+
+    <input type="text" id="des" placeholder="Description..." required>
+
+    <input type="text" id="due" placeholder="Due date..." required>
+
+    <select id="pri">
+      <option value="high">High Priority</option>
+      <option value="medium" selected>Medium Priority</option>
+      <option value="low">Low Priority</option>
+    </select>
+
+    <select id="col">
+      <option value="todo">Todo</option>
+      <option value="pending">Pending</option>
+      <option value="progress">In Progress</option>
+      <option value="hold">On Hold</option>
+    </select>
+
+    <button type="submit">+ Add Task</button>
+
+  </form>
+
+  <main class="board">
+
+    <section class="box on" id="todo">
+      <h2>Todo</h2>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Design Website Layout</h3>
+        <p>Create the basic layout and structure of the student project website</p>
+        <p class="due"><b>Due:</b> 20 August, 2026</p>
+        <span class="tag high">High Priority</span>
+      </div>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Gather Project Resources</h3>
+        <p>Collect images, documents, and information needed for the project</p>
+        <p class="due"><b>Due:</b> 22 August, 2026</p>
+        <span class="tag medium">Medium Priority</span>
+      </div>
+    </section>
+
+    <section class="box" id="pending">
+      <h2>Pending</h2>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Check Project Requirements</h3>
+        <p>Review the instructor requirements before starting development</p>
+        <p class="due"><b>Due:</b> 24 August, 2026</p>
+        <span class="tag high">High Priority</span>
+      </div>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Organize Project Files</h3>
+        <p>Arrange images, documents, and other project materials properly</p>
+        <p class="due"><b>Due:</b> 26 August, 2026</p>
+        <span class="tag medium">Medium Priority</span>
+      </div>
+    </section>
+
+    <section class="box" id="progress">
+      <h2>In Progress</h2>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Develop Main Features</h3>
+        <p>Build the important features and functionality of the project</p>
+        <p class="due"><b>Due:</b> 30 August, 2026</p>
+        <span class="tag high">High Priority</span>
+      </div>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Test User Interface</h3>
+        <p>Check the interface and fix problems with buttons, layout and navigation</p>
+        <p class="due"><b>Due:</b> 2 September, 2026</p>
+        <span class="tag high">High Priority</span>
+      </div>
+    </section>
+
+    <section class="box" id="hold">
+      <h2>On Hold</h2>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Get Instructor Feedback</h3>
+        <p>Project changes are paused until feedback is received from the instructor</p>
+        <p class="due"><b>Due:</b> 30 August, 2026</p>
+        <span class="tag high">High Priority</span>
+      </div>
+
+      <div class="card">
+        <button class="del">&times;</button>
+        <h3>Update Project Content</h3>
+        <p>Content updates are waiting until the final project requirements are confirmed</p>
+        <p class="due"><b>Due:</b> 7 September, 2026</p>
+        <span class="tag low">Low Priority</span>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

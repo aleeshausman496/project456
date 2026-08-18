@@ -1,0 +1,255 @@
+Student Project Board CSS
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0e7490;
+  margin: 0;
+  padding: 20px;
+}
+
+header {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  margin: 0;
+  color: #155e75;
+  font-size: 26px;
+}
+
+#btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+#td {
+  background: #16a34a;
+}
+
+#pn {
+  background: #ca8a04;
+}
+
+#pg {
+  background: #2563eb;
+}
+
+#hd {
+  background: #dc2626;
+}
+
+#al {
+  background: #0f172a;
+}
+
+.btn:hover {
+  opacity: .85;
+}
+
+.btn.on {
+  outline: 3px solid white;
+  transform: scale(1.05);
+}
+
+#fm {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#fm input,
+#fm select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+#fm button {
+  background: #155e75;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#fm button:hover {
+  background: #0e7490;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.box {
+  background: #f3f4f6;
+  border-radius: 8px;
+  padding: 15px;
+  min-height: 450px;
+}
+
+.box h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+#todo h2 {
+  color: #16a34a;
+}
+
+#pending h2 {
+  color: #d97706;
+}
+
+#progress h2 {
+  color: #2563eb;
+}
+
+#hold h2 {
+  color: #dc2626;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  position: relative;
+  min-height: 110px;
+}
+
+.card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  padding-right: 20px;
+}
+
+.card p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+.due {
+  margin-top: 8px !important;
+}
+
+.tag {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 4px;
+  margin-top: 6px;
+}
+
+.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.medium {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.low {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.del {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.del:hover {
+  color: #ef4444;
+}
+
+.box.on {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .15);
+}
+
+.box.on .card:hover {
+  box-shadow: 0 3px 10px rgba(0, 0, 0, .1);
+  background: #f8ebf8;
+}
+
+.box:not(.on) .card * {
+  visibility: hidden;
+}
+
+.box:not(.on) .card::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  width: 75%;
+  height: 14px;
+  background: #9ca3af;
+  border-radius: 8px;
+  box-shadow:
+    0 22px 0 #9ca3af,
+    0 44px 0 -2px #9ca3af;
+}
+
+@media (max-width: 900px) {
+  .board {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  .board {
+    grid-template-columns: 1fr;
+  }
+
+  #fm input,
+  #fm select,
+  #fm button {
+    width: 100%;
+  }
+}
